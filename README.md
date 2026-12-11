@@ -1,6 +1,6 @@
-@@ -0,0 +1,18 @
+
 # 💫 About Me:
-Hi, I am Hardik - Data Analyst Aspirant ,Proactive and motivated Mathematics graduate with practical exposure to operations, data analysis,<br>and business workflows.<br><br>* Recently trained in Python, data analytics and AI applications in business and trained in PowerBI, solving business problem and make interactive dashboards. <br>* Comfortable working with data to understand trends, improve processes, and support decision-making.<br>* Experienced in communication, structured thinking and cross-functional coordination.<br>* I aim to contribute by combining analytical tools with business understanding -using data visualization, automation, and problem-solving to add clarity and value. <br>* With a foundation in leadership and real-world project work, I am looking to grow in data-driven roles that support smarter, insight-based actions.
+**Hi, I am Hardik** - Data Analyst Aspirant ,Proactive and motivated Mathematics graduate with practical exposure to operations, data analysis,<br>and business workflows.<br><br>* Recently trained in Python, data analytics and AI applications in business and trained in PowerBI, solving business problem and make interactive dashboards. <br>* Comfortable working with data to understand trends, improve processes, and support decision-making.<br>* Experienced in communication, structured thinking and cross-functional coordination.<br>* I aim to contribute by combining analytical tools with business understanding -using data visualization, automation, and problem-solving to add clarity and value. <br>* With a foundation in leadership and real-world project work, I am looking to grow in data-driven roles that support smarter, insight-based actions.
 
 
 ## 🌐 Socials:
